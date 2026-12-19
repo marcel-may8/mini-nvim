@@ -5,3 +5,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # Exclude macOS metadata files by default
 # rev 12 (2026-12-15): polish formatting (check=103ms, ref=3941)
 # rev 13 (2026-12-17): simplify defaults (check=126ms, ref=66a2)
+# rev 14 (2026-12-19): refine output (check=99ms, ref=4d10)
