@@ -7,3 +7,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 13 (2026-12-17): simplify defaults (check=126ms, ref=66a2)
 # rev 14 (2026-12-19): refine output (check=99ms, ref=4d10)
 # rev 15 (2026-12-21): fix handling (check=151ms, ref=21a5)
+# rev 16 (2026-12-23): update helpers (check=17ms, ref=bdd3)
