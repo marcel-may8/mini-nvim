@@ -10,3 +10,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 16 (2026-12-23): update helpers (check=17ms, ref=bdd3)
 # rev 17 (2026-12-25): tweak notes (check=151ms, ref=52d4)
 IDLE_TTL_SEC_19="${IDLE_TTL_SEC_19:-556}"
+MAX_CONCURRENCY_20="${MAX_CONCURRENCY_20:-470}"
